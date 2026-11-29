@@ -5,10 +5,10 @@ draft: false
 tags: ["AI", "AI Agents", "Meta", "Muse", "Muse Code", "Developer Tools", "Engineering"]
 summary: "Meta's Muse is late to a race ChatGPT and Claude have led for years. I still think it is where personal AI is going: Meta has the infrastructure, the talent, the software and 3.64 billion daily users, and it is building the agent the right way."
 images:
-  - /posts/dont-sleep-on-muse-metas-underdog/lead.png
+  - /posts/dont-sleep-on-muse-metas-underdog/room-of-its-own.png
 ---
 
-![A room of its own: you ask Muse from WhatsApp or the Muse app, the agent works inside a private Muse Secure VM with its own browser, and a guard called Sentinel checks everything that goes out to the internet](/posts/dont-sleep-on-muse-metas-underdog/lead.png)
+![A person sends a request from a phone to a friendly agent working at a desk inside a small room floating in the clouds, while a guard at the door checks what goes out](/posts/dont-sleep-on-muse-metas-underdog/room-of-its-own.png)
 
 *1,705 words · 9 min read*
 
@@ -16,7 +16,7 @@ images:
 
 *Caveat: This was written with research assistance from AI tools, but I curated the content, edited the draft, and cross-checked the references. Originality.ai rates this post as most likely human-written (less than 10% AI).*
 
-*Image: The diagrams and the terminal image in this post were created with Claude Code (Claude Fable 5.2). The lead diagram is my simplified reading of Meta's public description, not an official Meta diagram.*
+*Image: The illustration above is AI-generated. The diagrams and the terminal image in this post were created with Claude Code (Claude Fable 5.2). The Secure VM diagram is my simplified reading of Meta's public description, not an official Meta diagram.*
 
 Anyone using AI in the industry has dabbled with or used ChatGPT (Codex) and Claude. Almost nobody uses Muse. I was in the same camp until a few weeks ago (most of my days at work and at home are focused on using multi-agents via Claude and ChatGPT). But after going to Muse, I got “mused” - it just blew my mind, especially when I went deep into it during Thanksgiving (I am not very social by nature - I'd rather eat and let my wife handle the hosting - while I lock myself in my home office tinkering around with code and hardware).
 
@@ -37,6 +37,10 @@ An agent that reads your email and spends your money needs security in its devel
 **Explain it to a ten-year-old.** Muse gets its own locked workshop. It can make a mess in there, but the mess cannot walk into your bedroom. A guard at the door checks everything that leaves.
 
 The guard’s name is Sentinel, a second agent kept apart from Muse. The security paradigm is that nothing Muse does reaches the internet unless it has been blessed by Sentinel. Muse uses your password without seeing it. It asks before sending an email or making a purchase and, more importantly, keeps an audit trail. I used it recently to get my DMV work done at WA DOL and sold off my old Camry via CarFax seamlessly. It calls for you to find docs - it is damn impressive.
+
+![A room of its own: you ask Muse from WhatsApp or the Muse app, the agent works inside a private Muse Secure VM with its own browser, and a guard called Sentinel checks everything that goes out to the internet](/posts/dont-sleep-on-muse-metas-underdog/lead.png)
+
+*The same idea as a diagram: you, the Secure VM, Sentinel at the door, and the internet.*
 
 What I liked about Meta’s approach to Muse is the design transparency (in the past, like many engineers, I used Meta whitepapers and blogs as foundations for my work in distributed systems and GPUs / RDMA at scale - the engineering community at Meta has a very strong adherence to open source, unlike other labs - which resonates clearly with me). They did the same with [Muse development](https://muse.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse).
 
