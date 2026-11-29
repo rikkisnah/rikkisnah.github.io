@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker></defs>
+<rect width="1600" height="560" fill="#fafaf7"/>
+<text x="800" y="80" text-anchor="middle" font-size="44" font-weight="700" fill="#111827">Putting Muse on the AIPI Lite EVO</text>
+<text x="800" y="124" text-anchor="middle" font-size="24" fill="#4b5563">Four steps, from AIPI's setup page. The stock system is backed up first.</text>
+<rect x="70" y="180" width="320" height="250" rx="22" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<circle cx="114" cy="226" r="24" fill="#1d4ed8"/><text x="114" y="236" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">1</text>
+<text x="230.0" y="292" text-anchor="middle" font-size="28" font-weight="700" fill="#111827">Computer</text>
+<text x="230.0" y="336" text-anchor="middle" font-size="22" fill="#374151">Chrome or Edge</text>
+<text x="230.0" y="368" text-anchor="middle" font-size="22" fill="#374151">gadgets.muse.ai</text>
+<text x="230.0" y="400" text-anchor="middle" font-size="22" fill="#374151">generate a token</text>
+<line x1="396" y1="305" x2="442" y2="305" stroke="#374151" stroke-width="4" marker-end="url(#a)"/>
+<rect x="450" y="180" width="320" height="250" rx="22" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<circle cx="494" cy="226" r="24" fill="#1d4ed8"/><text x="494" y="236" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">2</text>
+<text x="610.0" y="292" text-anchor="middle" font-size="28" font-weight="700" fill="#111827">USB-C cable</text>
+<text x="610.0" y="336" text-anchor="middle" font-size="22" fill="#374151">plug in the AIPI</text>
+<text x="610.0" y="368" text-anchor="middle" font-size="22" fill="#374151">paste the token</text>
+<text x="610.0" y="400" text-anchor="middle" font-size="22" fill="#374151">click Connect</text>
+<line x1="776" y1="305" x2="822" y2="305" stroke="#374151" stroke-width="4" marker-end="url(#a)"/>
+<rect x="830" y="180" width="320" height="250" rx="22" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<circle cx="874" cy="226" r="24" fill="#1d4ed8"/><text x="874" y="236" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">3</text>
+<text x="990.0" y="292" text-anchor="middle" font-size="28" font-weight="700" fill="#111827">Muse phone app</text>
+<text x="990.0" y="336" text-anchor="middle" font-size="22" fill="#374151">Developer mode on</text>
+<text x="990.0" y="368" text-anchor="middle" font-size="22" fill="#374151">tap + and pick</text>
+<text x="990.0" y="400" text-anchor="middle" font-size="22" fill="#374151">the device</text>
+<line x1="1156" y1="305" x2="1202" y2="305" stroke="#374151" stroke-width="4" marker-end="url(#a)"/>
+<rect x="1210" y="180" width="320" height="250" rx="22" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="1254" cy="226" r="24" fill="#1d4ed8"/><text x="1254" y="236" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff">4</text>
+<text x="1370.0" y="292" text-anchor="middle" font-size="28" font-weight="700" fill="#111827">AIPI Lite EVO</text>
+<text x="1370.0" y="336" text-anchor="middle" font-size="22" fill="#374151">join 2.4 GHz Wi-Fi</text>
+<text x="1370.0" y="368" text-anchor="middle" font-size="22" fill="#374151">hold right button,</text>
+<text x="1370.0" y="400" text-anchor="middle" font-size="22" fill="#374151">talk, let go</text>
+<text x="800" y="500" text-anchor="middle" font-size="22" fill="#6b7280">Firmware: Meta's open-source Muse Gadgets SDK, packaged by AIPI. AIPI is not affiliated with Meta.</text></svg>

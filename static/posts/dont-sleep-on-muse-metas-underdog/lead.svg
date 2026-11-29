@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker>
+  </defs>
+  <rect width="1600" height="900" fill="#fafaf7"/>
+  <text x="800" y="90" text-anchor="middle" font-size="50" font-weight="700" fill="#111827">A room of its own</text>
+  <text x="800" y="138" text-anchor="middle" font-size="26" fill="#4b5563">How Meta's Muse agent works: a private cloud computer with a guard at the door</text>
+
+  <!-- You -->
+  <rect x="70" y="330" width="250" height="240" rx="22" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+  <text x="195" y="390" text-anchor="middle" font-size="34" font-weight="700" fill="#111827">You</text>
+  <text x="195" y="440" text-anchor="middle" font-size="24" fill="#374151">WhatsApp</text>
+  <text x="195" y="478" text-anchor="middle" font-size="24" fill="#374151">Muse app</text>
+  <text x="195" y="516" text-anchor="middle" font-size="24" fill="#374151">muse.ai</text>
+
+  <!-- VM -->
+  <rect x="460" y="220" width="620" height="460" rx="28" fill="#eef4ff" stroke="#1d4ed8" stroke-width="4"/>
+  <text x="770" y="278" text-anchor="middle" font-size="34" font-weight="700" fill="#1e3a8a">Muse Secure VM</text>
+  <text x="770" y="314" text-anchor="middle" font-size="22" fill="#1e3a8a">an isolated Linux computer in the cloud, one per user</text>
+  <rect x="500" y="350" width="250" height="130" rx="16" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="625" y="408" text-anchor="middle" font-size="28" font-weight="700" fill="#111827">Muse agent</text>
+  <text x="625" y="444" text-anchor="middle" font-size="19" fill="#4b5563">plans and does the task</text>
+  <rect x="790" y="350" width="250" height="130" rx="16" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="915" y="408" text-anchor="middle" font-size="28" font-weight="700" fill="#111827">Browser</text>
+  <text x="915" y="444" text-anchor="middle" font-size="21" fill="#4b5563">you can watch it work</text>
+  <rect x="500" y="510" width="540" height="130" rx="16" fill="#ffffff" stroke="#1d4ed8" stroke-width="2.5"/>
+  <text x="770" y="568" text-anchor="middle" font-size="23" font-weight="700" fill="#111827">Your connected data and task history</text>
+  <text x="770" y="604" text-anchor="middle" font-size="17" fill="#4b5563">passwords stay in secure storage, hidden from the agent</text>
+
+  <!-- Sentinel -->
+  <rect x="1130" y="350" width="170" height="200" rx="18" fill="#fff7ed" stroke="#c2410c" stroke-width="4"/>
+  <text x="1215" y="430" text-anchor="middle" font-size="30" font-weight="700" fill="#9a3412">Sentinel</text>
+  <text x="1215" y="468" text-anchor="middle" font-size="21" fill="#9a3412">the guard</text>
+  <text x="1215" y="496" text-anchor="middle" font-size="21" fill="#9a3412">at the door</text>
+
+  <!-- Internet -->
+  <rect x="1360" y="330" width="180" height="240" rx="22" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+  <text x="1450" y="420" text-anchor="middle" font-size="28" font-weight="700" fill="#111827">Internet</text>
+  <text x="1450" y="462" text-anchor="middle" font-size="22" fill="#374151">email, shops,</text>
+  <text x="1450" y="492" text-anchor="middle" font-size="22" fill="#374151">calendars</text>
+
+  <!-- arrows -->
+  <line x1="320" y1="420" x2="452" y2="420" stroke="#374151" stroke-width="4" marker-end="url(#a)"/>
+  <text x="388" y="402" text-anchor="middle" font-size="20" fill="#374151">ask</text>
+  <line x1="460" y1="500" x2="328" y2="500" stroke="#374151" stroke-width="4" marker-end="url(#a)"/>
+  <text x="392" y="532" text-anchor="middle" font-size="20" fill="#374151">approve?</text>
+  <line x1="1080" y1="450" x2="1122" y2="450" stroke="#374151" stroke-width="4" marker-end="url(#a)"/>
+  <line x1="1300" y1="450" x2="1352" y2="450" stroke="#374151" stroke-width="4" marker-end="url(#a)"/>
+
+  <text x="800" y="760" text-anchor="middle" font-size="26" fill="#111827">Nothing the agent does reaches the internet unless Sentinel approves it.</text>
+  <text x="800" y="800" text-anchor="middle" font-size="26" fill="#111827">It asks you before it sends an email or spends money, and keeps an audit trail.</text>
+  <text x="800" y="860" text-anchor="middle" font-size="19" fill="#6b7280">Simplified from Meta's public description of Muse Secure VM (September 2026). Not an official Meta diagram.</text>
+</svg>

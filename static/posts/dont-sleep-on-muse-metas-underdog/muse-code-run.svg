@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="850" viewBox="0 0 1500 850">
+<rect width="1500" height="850" rx="18" fill="#111827"/>
+<rect width="1500" height="56" rx="18" fill="#1f2937"/><rect y="38" width="1500" height="18" fill="#1f2937"/>
+<circle cx="34" cy="28" r="9" fill="#ef4444"/><circle cx="64" cy="28" r="9" fill="#f59e0b"/><circle cx="94" cy="28" r="9" fill="#22c55e"/>
+<text x="750.0" y="36" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#9ca3af">Muse Code 1.4.25 - muse exec - 2026-11-29</text>
+<text x="36" y="96" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f9fafb">$ python3 -m unittest -q</text>
+<text x="36" y="130" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#d1d5db">Ran 2 tests in 0.000s</text>
+<text x="36" y="164" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#f87171">FAILED (failures=1, errors=1)</text>
+<text x="36" y="198" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#d1d5db"></text>
+<text x="36" y="232" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f9fafb">$ muse exec --workspace ~/muse-demo --reasoning-effort low \</text>
+<text x="36" y="266" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f9fafb">    "fix the failing tests in this folder and run them again with python3 -m unittest"</text>
+<text x="36" y="300" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#9ca3af">muse: workspace root: ~/muse-demo (explicit)</text>
+<text x="36" y="334" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#9ca3af">muse: Skills: 45 loaded · 1 warning · 17 details hidden</text>
+<text x="36" y="368" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#9ca3af">muse: Agent delegation: auto unavailable: workspace is untrusted.</text>
+<text x="36" y="402" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#9ca3af">muse: warning: project MCP servers from .mcp.json, if any, are not loaded because the</text>
+<text x="36" y="436" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#9ca3af">      workspace is untrusted; restart with --trust-workspace to load them</text>
+<text x="36" y="470" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#d1d5db">Fixed both failures in gpu_health.py: removed the `* 100` so it returns a fraction</text>
+<text x="36" y="504" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#d1d5db">(0.75, not 75.0), and return `0.0` for an empty fleet instead of dividing by zero.</text>
+<text x="36" y="538" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#d1d5db"></text>
+<text x="36" y="572" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#d1d5db">Verified with `python3 -m unittest`: 2 tests ran, OK.</text>
+<text x="36" y="606" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#d1d5db"></text>
+<text x="36" y="640" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#9ca3af">real    0m19.189s</text>
+<text x="36" y="674" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#d1d5db"></text>
+<text x="36" y="708" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="700" fill="#f9fafb">$ python3 -m unittest -q</text>
+<text x="36" y="742" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#d1d5db">Ran 2 tests in 0.000s</text>
+<text x="36" y="776" xml:space="preserve" font-family="DejaVu Sans Mono, monospace" font-size="24" font-weight="400" fill="#4ade80">OK</text>
+</svg>
