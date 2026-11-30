@@ -39,6 +39,11 @@ theme = 'hugo-paper'
     url = "/teach/"
     weight = 33
   [[menu.main]]
+    identifier = "coaching"
+    name = "Coaching"
+    url = "https://igotanoffer.com/en/coach/rik"
+    weight = 34
+  [[menu.main]]
     identifier = "about"
     name = "About"
     url = "/about/"

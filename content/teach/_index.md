@@ -43,6 +43,12 @@ The bar on fundamentals went up, not down. A tool amplifies what you already kno
 
 Before the systems or GPU lessons, read [how to approach a system design question](/teach/system-design-in-a-hurry/). It is the plan every design lesson here follows.
 
+## Classes and coaching
+
+If you want to practise with me rather than read, I offer one-to-one sessions through IGotAnOffer: coding and system design mock interviews, GPU and AI infrastructure design rounds, resume reviews, and career and leadership coaching. You get the same format as the lessons here, live, with feedback on where your answer lost its structure.
+
+[Book a session on my IGotAnOffer profile](https://igotanoffer.com/en/coach/rik).
+
 ## Books
 
 I keep a short list of the books I actually recommend to senior and staff candidates, with links to buy them. It is on the [book list](/teach/books/) page.

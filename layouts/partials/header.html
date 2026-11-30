@@ -67,6 +67,7 @@
       <a
         class="block text-center text-xl leading-[5rem] lg:text-base lg:font-normal"
         href="{{- .URL -}}"
+        {{- if hasPrefix .URL "http" }} target="_blank" rel="noopener"{{ end }}
         >{{- .Name -}}</a
       >
       {{- end -}}
