@@ -8,8 +8,12 @@ GREEN='\033[0;32m'
 BLUE='\033[0;34m'
 NC='\033[0m' # No Color
 
-# GitHub SSH: port 443 + dedicated key (port 22 blocked on some networks)
-export GIT_SSH_COMMAND='ssh -i ~/.ssh/id_github_rsa -o IdentitiesOnly=yes -o ConnectTimeout=30 -p 443 -o Hostname=ssh.github.com'
+# GitHub SSH: port 443 + dedicated key (port 22 blocked on some networks).
+# Only on machines that have that key (the Linux desktop). Elsewhere, such as
+# the Mac, ~/.ssh/config already picks the right key for github.com.
+if [ -f "$HOME/.ssh/id_github_rsa" ]; then
+  export GIT_SSH_COMMAND='ssh -i ~/.ssh/id_github_rsa -o IdentitiesOnly=yes -o ConnectTimeout=30 -p 443 -o Hostname=ssh.github.com'
+fi
 
 echo -e "${BLUE}=== Hugo Blog Sync ===${NC}"
 echo "Repository: rikkisnah.github.io"
