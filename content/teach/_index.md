@@ -20,11 +20,13 @@ What surprised me when I went back through them is how little I had to change. T
 
 ## What is here
 
-Three tracks. Each lesson is one problem, one page.
+Five tracks. Each lesson is one problem, one page.
 
 - **Coding.** The classics. Not because interviewers are lazy, but because a classic tells me in fifteen minutes whether you can hold a data structure in your head and talk while you type.
 - **Systems.** The design round. Load balancers, rate limiters, pipelines, schedulers. Boxes and arrows, but the interesting part is always the question I ask after you draw them: what breaks first.
 - **GPU and AI.** The round that did not exist ten years ago. What a GPU actually is, how a thousand of them talk to each other, and how you know a brand new cluster is healthy before a customer finds out it is not.
+- **Linux and OS.** The round with no whiteboard. A machine is slow, or full, or will not boot, and you find out why one command at a time, saying what you expect before you run it.
+- **Behavioral.** The round people prepare least. One question per page, what it is really asking, and a shape for the answer.
 
 ## How AI changed the interview
 
@@ -55,4 +57,4 @@ I keep a short list of the books I actually recommend to senior and staff candid
 
 ## The small print
 
-None of the questions here come from a live interview loop at any company I have worked for. They are classics you will find in every book on the list above, retold in my words with my drawings. Everything here is my personal view and does not represent my employer.
+The questions here are classics and publicly reported questions, retold in my words with my drawings. None is copied from any company's interview loop, and no company, interviewer or candidate is named. Everything here is my personal view and does not represent my employer.

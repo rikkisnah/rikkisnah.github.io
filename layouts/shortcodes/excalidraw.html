@@ -6,9 +6,9 @@
 {{- $img := false -}}{{- with .Get "png" }}{{ $img = resources.Get (strings.TrimPrefix "/" .) }}{{ end -}}
 <figure class="excalidraw-embed">
   {{- if $img -}}
-  <a href="{{ $ro }}" target="_blank" rel="noopener" title="Open the interactive board"><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $t }}" loading="eager" decoding="async"></a>
+  {{ if $id }}<a href="{{ $ro }}" target="_blank" rel="noopener" title="Open the interactive board">{{ end }}<img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" alt="{{ $t }}" loading="eager" decoding="async">{{ if $id }}</a>{{ end }}
   {{- else -}}
   <iframe src="{{ $ro }}" title="{{ $t }}" allowfullscreen style="height:640px"></iframe>
   {{- end -}}
-  <figcaption>{{ $t }}. <a href="{{ $ro }}" target="_blank" rel="noopener">Open interactive board</a>{{ with $src }} · <a href="https://excalidraw.com/#url={{ site.BaseURL | strings.TrimSuffix "/" }}{{ . }}" target="_blank" rel="noopener">Edit your own copy in Excalidraw</a> · <a href="{{ . }}">download .excalidraw</a>{{ end }}</figcaption>
+  <figcaption>{{ $t }}.{{ if $id }} <a href="{{ $ro }}" target="_blank" rel="noopener">Open interactive board</a>{{ end }}{{ with $src }}{{ if $id }} ·{{ end }} <a href="https://excalidraw.com/#url={{ site.BaseURL | strings.TrimSuffix "/" }}{{ . }}" target="_blank" rel="noopener">Edit your own copy in Excalidraw</a> · <a href="{{ . }}">download .excalidraw</a>{{ end }}</figcaption>
 </figure>
