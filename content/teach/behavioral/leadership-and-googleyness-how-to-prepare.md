@@ -208,6 +208,7 @@ And one of my own, for the conflict question. An engineer on my team did not agr
 ## Go deeper
 
 - [How to answer a behavioral question](/teach/behavioral/how-to-answer-a-behavioral-question/), the shape, at two minutes and at ten.
+- [The story bank worksheet](/teach/behavioral/the-story-bank-worksheet/), the blank tables to copy and a seven-day practice log.
 - [Questions about your own role](/teach/behavioral/questions-about-your-own-role/), for "what did you do, exactly".
 - [Design a Multi-Agent System for GPU Fleet Incidents](/teach/gpu-ai/design-a-multi-agent-system-for-gpu-fleet-incidents/), a design answer where the last six minutes are the leadership plan.
 - [How to approach a system design question](/teach/system-design-in-a-hurry/), the 45-minute plan the eight sentences fit into.
