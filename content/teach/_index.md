@@ -45,6 +45,15 @@ The bar on fundamentals went up, not down. A tool amplifies what you already kno
 
 Before the systems or GPU lessons, read [how to approach a system design question](/teach/system-design-in-a-hurry/). It is the plan every design lesson here follows.
 
+## The patterns, on one page each
+
+If you want the map before the lessons, start with these two posts. Each one lists the patterns, the words in a question that give each pattern away, and the lessons here to do for it.
+
+- [Fourteen coding interview patterns, explained simply](/posts/coding-interview-patterns/)
+- [Eight system design interview patterns, explained simply](/posts/system-design-interview-patterns/)
+
+New in December: [thirty-one interview questions, answered as lessons](/posts/thirty-one-interview-questions-answered/). It is the index to the newest lessons in every track.
+
 ## Classes and coaching
 
 If you want to practise with me rather than read, I offer one-to-one sessions through IGotAnOffer: coding and system design mock interviews, GPU and AI infrastructure design rounds, resume reviews, and career and leadership coaching. You get the same format as the lessons here, live, with feedback on where your answer lost its structure.

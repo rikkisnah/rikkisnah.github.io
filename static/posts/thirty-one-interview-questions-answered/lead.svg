@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="a" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker>
+<marker id="ab" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#1d4ed8"/></marker>
+<marker id="ao" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#c2410c"/></marker>
+<marker id="ag" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#047857"/></marker>
+<marker id="ap" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#6d28d9"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#fafaf7"/>
+<text x="800.0" y="74" text-anchor="middle" font-size="46" fill="#111827" font-weight="700">Thirty-one questions, five tracks</text>
+<text x="800.0" y="118" text-anchor="middle" font-size="24" fill="#4b5563">Each lesson: the question, a picture a ten-year-old would follow, the steps, the follow-ups.</text>
+<rect x="150" y="160" width="1300" height="122" rx="18" fill="#ecfdf5" stroke="#047857" stroke-width="3"/>
+<rect x="174" y="186" width="92" height="70" rx="16" fill="#ffffff" stroke="#047857" stroke-width="3"/>
+<text x="220" y="235" text-anchor="middle" font-size="40" fill="#065f46" font-weight="700">12</text>
+<text x="296" y="216" text-anchor="start" font-size="32" fill="#065f46" font-weight="700">GPU and AI infrastructure</text>
+<text x="296" y="256" text-anchor="start" font-size="23" fill="#374151">repair, upgrades, a degraded switch, a guarantee, validation</text>
+<rect x="150" y="300" width="1300" height="122" rx="18" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="174" y="326" width="92" height="70" rx="16" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="220" y="375" text-anchor="middle" font-size="40" fill="#1e3a8a" font-weight="700">8</text>
+<text x="296" y="356" text-anchor="start" font-size="32" fill="#1e3a8a" font-weight="700">Coding</text>
+<text x="296" y="396" text-anchor="start" font-size="23" fill="#374151">sweep lines, graph walks, a paginated API, a thread-safe store</text>
+<rect x="150" y="440" width="1300" height="122" rx="18" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<rect x="174" y="466" width="92" height="70" rx="16" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="220" y="515" text-anchor="middle" font-size="40" fill="#9a3412" font-weight="700">8</text>
+<text x="296" y="496" text-anchor="start" font-size="32" fill="#9a3412" font-weight="700">Behavioral</text>
+<text x="296" y="536" text-anchor="start" font-size="23" fill="#374151">deadlines, feedback, quality, and what you built yourself</text>
+<rect x="150" y="580" width="1300" height="122" rx="18" fill="#f5f3ff" stroke="#6d28d9" stroke-width="3"/>
+<rect x="174" y="606" width="92" height="70" rx="16" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<text x="220" y="655" text-anchor="middle" font-size="40" fill="#4c1d95" font-weight="700">2</text>
+<text x="296" y="636" text-anchor="start" font-size="32" fill="#4c1d95" font-weight="700">Linux and OS</text>
+<text x="296" y="676" text-anchor="start" font-size="23" fill="#374151">RDMA discards and a PCIe link at half width</text>
+<rect x="150" y="720" width="1300" height="122" rx="18" fill="#f5f3ff" stroke="#6d28d9" stroke-width="3"/>
+<rect x="174" y="746" width="92" height="70" rx="16" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<text x="220" y="795" text-anchor="middle" font-size="40" fill="#4c1d95" font-weight="700">1</text>
+<text x="296" y="776" text-anchor="start" font-size="32" fill="#4c1d95" font-weight="700">Systems design</text>
+<text x="296" y="816" text-anchor="start" font-size="23" fill="#374151">reliability around a component you cannot open</text>
+</svg>

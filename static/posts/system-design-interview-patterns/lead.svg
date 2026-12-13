@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="a" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker>
+<marker id="ab" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#1d4ed8"/></marker>
+<marker id="ao" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#c2410c"/></marker>
+<marker id="ag" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#047857"/></marker>
+<marker id="ap" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#6d28d9"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#fafaf7"/>
+<text x="800.0" y="74" text-anchor="middle" font-size="46" fill="#111827" font-weight="700">Eight system design patterns, one map</text>
+<text x="800.0" y="118" text-anchor="middle" font-size="24" fill="#4b5563">Top line: what the question says. Bottom lines: the pattern and its usual tools.</text>
+<rect x="50" y="150" width="735" height="158" rx="18" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="70" y="168" width="54" height="54" rx="27" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="97" y="205" text-anchor="middle" font-size="28" fill="#1e3a8a" font-weight="700">1</text>
+<text x="142" y="204" text-anchor="start" font-size="23" fill="#374151" font-style="italic">"Far more reads than writes"</text>
+<text x="142" y="250" text-anchor="start" font-size="30" fill="#1e3a8a" font-weight="700">Scale the reads</text>
+<text x="142" y="286" text-anchor="start" font-size="22" fill="#374151">index, replica, cache, CDN</text>
+<rect x="815" y="150" width="735" height="158" rx="18" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<rect x="835" y="168" width="54" height="54" rx="27" fill="#ffffff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="862" y="205" text-anchor="middle" font-size="28" fill="#1e3a8a" font-weight="700">2</text>
+<text x="907" y="204" text-anchor="start" font-size="23" fill="#374151" font-style="italic">"Too many writes for one database"</text>
+<text x="907" y="250" text-anchor="start" font-size="30" fill="#1e3a8a" font-weight="700">Scale the writes</text>
+<text x="907" y="286" text-anchor="start" font-size="22" fill="#374151">partition by key, batch, queue</text>
+<rect x="50" y="326" width="735" height="158" rx="18" fill="#ecfdf5" stroke="#047857" stroke-width="3"/>
+<rect x="70" y="344" width="54" height="54" rx="27" fill="#ffffff" stroke="#047857" stroke-width="3"/>
+<text x="97" y="381" text-anchor="middle" font-size="28" fill="#065f46" font-weight="700">3</text>
+<text x="142" y="380" text-anchor="start" font-size="23" fill="#374151" font-style="italic">"Users must see a change at once"</text>
+<text x="142" y="426" text-anchor="start" font-size="30" fill="#065f46" font-weight="700">Real-time updates</text>
+<text x="142" y="462" text-anchor="start" font-size="22" fill="#374151">long polling, SSE, WebSocket</text>
+<rect x="815" y="326" width="735" height="158" rx="18" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<rect x="835" y="344" width="54" height="54" rx="27" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="862" y="381" text-anchor="middle" font-size="28" fill="#9a3412" font-weight="700">4</text>
+<text x="907" y="380" text-anchor="start" font-size="23" fill="#374151" font-style="italic">"Two people want the same seat"</text>
+<text x="907" y="426" text-anchor="start" font-size="30" fill="#9a3412" font-weight="700">Contention</text>
+<text x="907" y="462" text-anchor="start" font-size="22" fill="#374151">transaction, lock, version check</text>
+<rect x="50" y="502" width="735" height="158" rx="18" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<rect x="70" y="520" width="54" height="54" rx="27" fill="#ffffff" stroke="#c2410c" stroke-width="3"/>
+<text x="97" y="557" text-anchor="middle" font-size="28" fill="#9a3412" font-weight="700">5</text>
+<text x="142" y="556" text-anchor="start" font-size="23" fill="#374151" font-style="italic">"One request, many steps that can fail"</text>
+<text x="142" y="602" text-anchor="start" font-size="30" fill="#9a3412" font-weight="700">Multi-step process</text>
+<text x="142" y="638" text-anchor="start" font-size="22" fill="#374151">saga, workflow engine</text>
+<rect x="815" y="502" width="735" height="158" rx="18" fill="#ecfdf5" stroke="#047857" stroke-width="3"/>
+<rect x="835" y="520" width="54" height="54" rx="27" fill="#ffffff" stroke="#047857" stroke-width="3"/>
+<text x="862" y="557" text-anchor="middle" font-size="28" fill="#065f46" font-weight="700">6</text>
+<text x="907" y="556" text-anchor="start" font-size="23" fill="#374151" font-style="italic">"The work takes minutes"</text>
+<text x="907" y="602" text-anchor="start" font-size="30" fill="#065f46" font-weight="700">Long-running task</text>
+<text x="907" y="638" text-anchor="start" font-size="22" fill="#374151">queue, workers, job status</text>
+<rect x="50" y="678" width="735" height="158" rx="18" fill="#f5f3ff" stroke="#6d28d9" stroke-width="3"/>
+<rect x="70" y="696" width="54" height="54" rx="27" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<text x="97" y="733" text-anchor="middle" font-size="28" fill="#4c1d95" font-weight="700">7</text>
+<text x="142" y="732" text-anchor="start" font-size="23" fill="#374151" font-style="italic">"The file is too big for an API call"</text>
+<text x="142" y="778" text-anchor="start" font-size="30" fill="#4c1d95" font-weight="700">Large files</text>
+<text x="142" y="814" text-anchor="start" font-size="22" fill="#374151">presigned URL, chunks, CDN</text>
+<rect x="815" y="678" width="735" height="158" rx="18" fill="#f5f3ff" stroke="#6d28d9" stroke-width="3"/>
+<rect x="835" y="696" width="54" height="54" rx="27" fill="#ffffff" stroke="#6d28d9" stroke-width="3"/>
+<text x="862" y="733" text-anchor="middle" font-size="28" fill="#4c1d95" font-weight="700">8</text>
+<text x="907" y="732" text-anchor="start" font-size="23" fill="#374151" font-style="italic">"One caller can flood everyone"</text>
+<text x="907" y="778" text-anchor="start" font-size="30" fill="#4c1d95" font-weight="700">Protect the system</text>
+<text x="907" y="814" text-anchor="start" font-size="22" fill="#374151">rate limit, backpressure</text>
+</svg>

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="a" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker>
+<marker id="ab" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#1d4ed8"/></marker>
+<marker id="ao" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#c2410c"/></marker>
+<marker id="ag" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#047857"/></marker>
+<marker id="ap" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#6d28d9"/></marker>
+</defs>
+<rect width="1600" height="640" fill="#fafaf7"/>
+<text x="800.0" y="66" text-anchor="middle" font-size="46" fill="#111827" font-weight="700">Three ways to walk a row of boxes</text>
+<rect x="40" y="100" width="493" height="500" rx="20" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="286.5" y="150" text-anchor="middle" font-size="30" fill="#1e3a8a" font-weight="700">Two pointers</text>
+<rect x="553" y="100" width="493" height="500" rx="20" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="799.5" y="150" text-anchor="middle" font-size="30" fill="#9a3412" font-weight="700">Sliding window</text>
+<rect x="1066" y="100" width="493" height="500" rx="20" fill="#ecfdf5" stroke="#047857" stroke-width="3"/>
+<text x="1312.5" y="150" text-anchor="middle" font-size="30" fill="#065f46" font-weight="700">Fast and slow pointers</text>
+<rect x="79" y="250" width="62" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<text x="110.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">1</text>
+<rect x="149" y="250" width="62" height="62" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="180.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">3</text>
+<rect x="219" y="250" width="62" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<text x="250.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">4</text>
+<rect x="289" y="250" width="62" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<text x="320.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">6</text>
+<rect x="359" y="250" width="62" height="62" rx="8" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="390.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">8</text>
+<rect x="429" y="250" width="62" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<text x="460.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">11</text>
+<text x="180.0" y="236" text-anchor="middle" font-size="26" fill="#1d4ed8" font-weight="700">L</text>
+<text x="390.0" y="236" text-anchor="middle" font-size="26" fill="#1d4ed8" font-weight="700">R</text>
+<line x1="150.0" y1="350" x2="210.0" y2="350" stroke="#1d4ed8" stroke-width="4" marker-end="url(#ab)"/>
+<line x1="420.0" y1="350" x2="360.0" y2="350" stroke="#1d4ed8" stroke-width="4" marker-end="url(#ab)"/>
+<text x="286.5" y="200" text-anchor="middle" font-size="21" fill="#374151">Sorted row. Find two that add to 11.</text>
+<text x="286.5" y="420" text-anchor="middle" font-size="24" fill="#111827" font-weight="700">3 + 8 = 11. Found it.</text>
+<text x="286.5" y="470" text-anchor="middle" font-size="21" fill="#374151">Sum too small: move L right.</text>
+<text x="286.5" y="502" text-anchor="middle" font-size="21" fill="#374151">Sum too big: move R left.</text>
+<text x="286.5" y="560" text-anchor="middle" font-size="21" fill="#1e3a8a" font-style="italic">One pass instead of every pair</text>
+<rect x="592" y="250" width="62" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<text x="623.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">2</text>
+<rect x="662" y="250" width="62" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<text x="693.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">1</text>
+<rect x="732" y="250" width="62" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<text x="763.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">5</text>
+<rect x="802" y="250" width="62" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<text x="833.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">1</text>
+<rect x="872" y="250" width="62" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<text x="903.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">3</text>
+<rect x="942" y="250" width="62" height="62" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<text x="973.0" y="290.0" text-anchor="middle" font-size="26" fill="#111827" font-weight="700">2</text>
+<rect x="724.0" y="240" width="218" height="82" rx="12" fill="none" stroke="#c2410c" stroke-width="5"/>
+<text x="799.5" y="200" text-anchor="middle" font-size="21" fill="#374151">Biggest sum of 3 neighbours.</text>
+<text x="693.0" y="362" text-anchor="middle" font-size="21" fill="#9a3412" font-weight="700">out: -1</text>
+<text x="903.0" y="362" text-anchor="middle" font-size="21" fill="#9a3412" font-weight="700">in: +3</text>
+<line x1="773.0" y1="390" x2="893.0" y2="390" stroke="#c2410c" stroke-width="4" marker-end="url(#ao)"/>
+<text x="799.5" y="440" text-anchor="middle" font-size="24" fill="#111827" font-weight="700">7 - 1 + 3 = 9</text>
+<text x="799.5" y="486" text-anchor="middle" font-size="21" fill="#374151">Add the one coming in,</text>
+<text x="799.5" y="518" text-anchor="middle" font-size="21" fill="#374151">take away the one going out.</text>
+<text x="799.5" y="560" text-anchor="middle" font-size="21" fill="#9a3412" font-style="italic">Never re-add the whole window</text>
+<text x="1312.5" y="200" text-anchor="middle" font-size="21" fill="#374151">Does this linked list loop?</text>
+<line x1="1166.0" y1="300.0" x2="1192.0" y2="300.0" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<line x1="1256.0" y1="300.0" x2="1282.0" y2="300.0" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<line x1="1346.0" y1="300.0" x2="1372.0" y2="300.0" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<line x1="1430.0" y1="318.0" x2="1458.8" y2="339.6" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<line x1="1462.0" y1="378.0" x2="1433.2" y2="399.6" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<line x1="1376.0" y1="420.0" x2="1350.0" y2="420.0" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<line x1="1291.0384911698648" y1="403.3589941132431" x2="1254.2897100074867" y2="378.8598066716578" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<line x1="1250.9615088301352" y1="343.3589941132431" x2="1287.7102899925133" y2="318.8598066716578" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<circle cx="1136" cy="300" r="27" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="1226" cy="300" r="27" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="1316" cy="300" r="27" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="1406" cy="300" r="27" fill="#dbeafe" stroke="#1d4ed8" stroke-width="3"/>
+<circle cx="1486" cy="360" r="27" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="1406" cy="420" r="27" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<circle cx="1316" cy="420" r="27" fill="#ecfdf5" stroke="#047857" stroke-width="3"/>
+<circle cx="1226" cy="360" r="27" fill="#ffffff" stroke="#94a3b8" stroke-width="3"/>
+<text x="1406" y="260" text-anchor="middle" font-size="19" fill="#1d4ed8" font-weight="700">slow: 1 step</text>
+<text x="1316" y="476" text-anchor="middle" font-size="19" fill="#065f46" font-weight="700">fast: 2 steps</text>
+<text x="1312.5" y="518" text-anchor="middle" font-size="21" fill="#374151">If there is a loop, fast laps slow.</text>
+<text x="1312.5" y="560" text-anchor="middle" font-size="21" fill="#065f46" font-style="italic">No extra memory needed</text>
+</svg>

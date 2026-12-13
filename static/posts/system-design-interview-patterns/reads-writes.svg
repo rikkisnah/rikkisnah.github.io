@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="640" viewBox="0 0 1600 640" font-family="DejaVu Sans, Helvetica, Arial, sans-serif">
+<defs>
+<marker id="a" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#374151"/></marker>
+<marker id="ab" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#1d4ed8"/></marker>
+<marker id="ao" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#c2410c"/></marker>
+<marker id="ag" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#047857"/></marker>
+<marker id="ap" markerUnits="userSpaceOnUse" markerWidth="20" markerHeight="20" refX="11" refY="6" orient="auto" viewBox="0 0 12 12"><path d="M0,0 L12,6 L0,12 z" fill="#6d28d9"/></marker>
+</defs>
+<rect width="1600" height="640" fill="#fafaf7"/>
+<text x="800.0" y="66" text-anchor="middle" font-size="46" fill="#111827" font-weight="700">Reads and writes scale in different ways</text>
+<rect x="40" y="100" width="740" height="500" rx="20" fill="#eef4ff" stroke="#1d4ed8" stroke-width="3"/>
+<text x="410" y="150" text-anchor="middle" font-size="30" fill="#1e3a8a" font-weight="700">Reads: make copies</text>
+<rect x="80" y="300" width="150" height="80" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<text x="155.0" y="348.0" text-anchor="middle" font-size="23" fill="#111827" font-weight="700">App</text>
+<rect x="300" y="200" width="240" height="80" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<text x="420.0" y="238.0" text-anchor="middle" font-size="23" fill="#111827" font-weight="700">Cache</text>
+<text x="420.0" y="266.0" text-anchor="middle" font-size="18" fill="#4b5563">answers kept in memory</text>
+<rect x="320" y="400" width="190" height="80" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<text x="415.0" y="448.0" text-anchor="middle" font-size="21" fill="#111827" font-weight="700">Main database</text>
+<rect x="580" y="330" width="160" height="70" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<text x="660.0" y="373.0" text-anchor="middle" font-size="23" fill="#111827" font-weight="700">Replica 1</text>
+<rect x="580" y="420" width="160" height="70" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<text x="660.0" y="463.0" text-anchor="middle" font-size="23" fill="#111827" font-weight="700">Replica 2</text>
+<line x1="230" y1="325" x2="292" y2="268" stroke="#1d4ed8" stroke-width="3" marker-end="url(#ab)"/>
+<text x="80" y="262" text-anchor="start" font-size="18" fill="#1e3a8a">1. look here first</text>
+<line x1="230" y1="358" x2="572" y2="372" stroke="#1d4ed8" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#ab)"/>
+<text x="400" y="352" text-anchor="middle" font-size="18" fill="#1e3a8a">2. miss: read a replica</text>
+<line x1="510" y1="430" x2="572" y2="392" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<line x1="510" y1="450" x2="572" y2="455" stroke="#374151" stroke-width="3" marker-end="url(#a)"/>
+<text x="545" y="520" text-anchor="middle" font-size="18" fill="#4b5563">copies follow the main</text>
+<text x="410" y="570" text-anchor="middle" font-size="21" fill="#1e3a8a" font-style="italic">The price: a copy can be a little out of date.</text>
+<rect x="820" y="100" width="740" height="500" rx="20" fill="#fff7ed" stroke="#c2410c" stroke-width="3"/>
+<text x="1190" y="150" text-anchor="middle" font-size="30" fill="#9a3412" font-weight="700">Writes: split the work</text>
+<rect x="860" y="300" width="150" height="80" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<text x="935.0" y="348.0" text-anchor="middle" font-size="23" fill="#111827" font-weight="700">App</text>
+<rect x="1070" y="300" width="170" height="80" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<text x="1155.0" y="338.0" text-anchor="middle" font-size="23" fill="#111827" font-weight="700">Queue</text>
+<text x="1155.0" y="366.0" text-anchor="middle" font-size="18" fill="#4b5563">soaks up bursts</text>
+<rect x="1330" y="200" width="190" height="70" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<text x="1425.0" y="233.0" text-anchor="middle" font-size="23" fill="#111827" font-weight="700">Shard A</text>
+<text x="1425.0" y="261.0" text-anchor="middle" font-size="18" fill="#4b5563">users A to H</text>
+<rect x="1330" y="305" width="190" height="70" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<text x="1425.0" y="338.0" text-anchor="middle" font-size="23" fill="#111827" font-weight="700">Shard B</text>
+<text x="1425.0" y="366.0" text-anchor="middle" font-size="18" fill="#4b5563">users I to P</text>
+<rect x="1330" y="410" width="190" height="70" rx="14" fill="#ffffff" stroke="#9ca3af" stroke-width="3"/>
+<text x="1425.0" y="443.0" text-anchor="middle" font-size="23" fill="#111827" font-weight="700">Shard C</text>
+<text x="1425.0" y="471.0" text-anchor="middle" font-size="18" fill="#4b5563">users Q to Z</text>
+<line x1="1010" y1="340" x2="1062" y2="340" stroke="#c2410c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="1240" y1="340" x2="1322" y2="240" stroke="#c2410c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="1240" y1="340" x2="1322" y2="340" stroke="#c2410c" stroke-width="3" marker-end="url(#ao)"/>
+<line x1="1240" y1="340" x2="1322" y2="440" stroke="#c2410c" stroke-width="3" marker-end="url(#ao)"/>
+<text x="1150" y="440" text-anchor="middle" font-size="18" fill="#9a3412">pick the shard</text>
+<text x="1150" y="464" text-anchor="middle" font-size="18" fill="#9a3412">from the key</text>
+<text x="1190" y="570" text-anchor="middle" font-size="21" fill="#9a3412" font-style="italic">The price: a question across shards gets slow.</text>
+</svg>
