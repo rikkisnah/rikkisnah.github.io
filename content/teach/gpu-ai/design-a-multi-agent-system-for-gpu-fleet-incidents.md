@@ -233,3 +233,4 @@ One thing is particular to GPUs: the cost of a wrong action. A reboot on a web s
 - [How to approach a system design question](/teach/system-design-in-a-hurry/), the 45-minute plan this answer follows.
 - [Design an On-Call Paging System](/teach/systems/design-an-on-call-paging-system/) and [Design a Safe Deployment System](/teach/systems/design-a-safe-deployment-system/), for the path that must keep working and the staged rollout.
 - [Tell me about working with ambiguity](/teach/behavioral/tell-me-about-working-with-ambiguity/), the behavioral version of the first two weeks.
+- [Leadership and Googleyness: how to prepare](/teach/behavioral/leadership-and-googleyness-how-to-prepare/), for the leadership half of this round.
