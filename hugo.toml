@@ -49,6 +49,11 @@ theme = 'hugo-paper'
     url = "/about/"
     weight = 20
   [[menu.main]]
+    identifier = "books"
+    name = "Books"
+    url = "/books/"
+    weight = 23
+  [[menu.main]]
     identifier = "publications"
     name = "Publications"
     url = "/publications/"

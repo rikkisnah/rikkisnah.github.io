@@ -7,6 +7,8 @@ draft: false
 
 A collection of my written work and articles on technology, society, and civil discourse.
 
+For book-length work, see [Books](/books/).
+
 ---
 
 ## Featured Publications

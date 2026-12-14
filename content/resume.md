@@ -10,7 +10,7 @@ Seattle, Washington, United States
 
 > In God we Trust, all others bring data
 
-**[Download PDF resume](/resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/rikkisnah) · [GitHub](https://github.com/rikkisnah) · [Publications](/publications/)
+**[Download PDF resume](/resume.pdf)** · [LinkedIn](https://www.linkedin.com/in/rikkisnah) · [GitHub](https://github.com/rikkisnah) · [Books](/books/) · [Publications](/publications/)
 
 ---
 
@@ -18,7 +18,7 @@ Seattle, Washington, United States
 
 Infrastructure engineer with 20+ years building and operating production platforms, the last seven on GPU/HPC compute at fleet scale. Leads the OCI GPU Infrastructure team, owning rack-scale cluster design, the data plane, validation, fleet health, and repair automation for a fleet spanning NVIDIA H100, GB200/GB300 NVL72, and AMD accelerators across dozens of production regions.
 
-Co-authored the engineering behind OCI's dedicated GB200 NVL72 rack-scale APIs. Works across the stack, from bare-metal and rack bring-up and RDMA/NCCL performance validation to the telemetry and fault classification that keep usable compute high across accelerator generations. Hands-on in Go and Python; comfortable across C/C++ systems code. Technical advisor to senior executives, public speaker, and author of a widely read body of writing on GPU infrastructure, NCCL, AI data centers, and AI-assisted engineering. Two pieces in particular, [The Complete NCCL Reference Guide](/posts/nccl-complete-reference-guide/) and [Attention Is All You Need: An Infrastructure Engineer's Guide](/posts/attention-is-all-you-need-and-all-you-need-to-know/), were well received across the industry and are used as working references by GPU infrastructure teams.
+Co-authored the engineering behind OCI's dedicated GB200 NVL72 rack-scale APIs. Works across the stack, from bare-metal and rack bring-up and RDMA/NCCL performance validation to the telemetry and fault classification that keep usable compute high across accelerator generations. Hands-on in Go and Python; comfortable across C/C++ systems code. Technical advisor to senior executives, public speaker, book author, and author of a widely read body of writing on GPU infrastructure, NCCL, AI data centers, and AI-assisted engineering. Two pieces in particular, [The Complete NCCL Reference Guide](/posts/nccl-complete-reference-guide/) and [Attention Is All You Need: An Infrastructure Engineer's Guide](/posts/attention-is-all-you-need-and-all-you-need-to-know/), were well received across the industry and are used as working references by GPU infrastructure teams.
 
 **Products delivered, chronologically:** Motorola phones, Aeroflex PXI, Amazon Kindle, AWS EC2 Windows, AWS WorkSpaces, AWS Load Balancers, Oracle Cloud Bare Metal, Oracle HPC/GPU.
 
@@ -115,6 +115,15 @@ Co-authored the engineering behind OCI's dedicated GB200 NVL72 rack-scale APIs. 
 
 ---
 
+## Books
+
+- **[The Senior Loop: Coding, System Design, Debugging and Behavioral Interviews at Top Tech Companies in the AI Era](https://www.amazon.com/dp/B0HTK9ML6F)** — Kindle eBook, 2026. Sole author. A guide to the senior, staff, and principal interview loop, with complete code and worksheets in a [companion repository](https://github.com/rikkisnah/the-senior-loop).
+- **[Architecting High-Performance AI Systems with GPU and CUDA](https://nikhilshetty.net/book/)** — Packt, in progress. Co-author with Dr. Nikhil Shetty. Thirteen chapters on designing, building, and operating GPU clusters for AI.
+
+More: [Books](/books/)
+
+---
+
 ## Selected Publications
 
 ### GPU and AI infrastructure
@@ -172,4 +181,4 @@ Full list: [Publications](/publications/) · All posts: [Posts](/posts/)
 
 ---
 
-*Last updated: September 2026*
+*Last updated: December 2026*
